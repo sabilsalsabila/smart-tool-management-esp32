@@ -84,7 +84,14 @@ images/     schematic, flowchart, prototype, web test photos
 
 ## My contribution
 
-[EDIT: write what you personally did, for example circuit design in Wokwi, flowchart, ESP32 programming, web monitoring, testing]
+As a member of a five-person team, I contributed to the design, implementation and testing of the system:
+
+- **ESP32 access-control firmware:** Developed the ESP32 program that reads RFID card UIDs from the RC522 module over SPI, validates them against the list of registered cards, and controls the servo lock accordingly.
+- **Web monitoring system:** Built the PHP and MySQL backend that receives access data from the ESP32 over HTTP POST, and the dashboard that displays the current device state and the latest access history.
+- **Circuit simulation:** Designed and simulated the circuit in Wokwi to verify the connections between the ESP32, RC522 reader and servo before building the physical prototype.
+- **System testing:** Tested the system with registered and unregistered cards, checking the servo response and whether the data was stored on the server.
+
+**Skills applied:** ESP32 / Arduino C++, SPI and I2C communication, PHP, MySQL, HTTP POST, circuit simulation in Wokwi.
 
 ## Possible improvements (from the report)
 
