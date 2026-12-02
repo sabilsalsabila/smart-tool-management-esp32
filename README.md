@@ -2,7 +2,7 @@
 
 An RFID-based electronic lock for a tool drawer in a laboratory or workshop. A registered RFID card opens the lock, and the transaction is sent over Wi-Fi to a web dashboard that shows the access history.
 
-Group coursework project for RFID Technology, Automation Engineering Technology, Faculty of Engineering, Universitas Negeri Jakarta, 2026.
+Group coursework project for RFID Technology, Automation Engineering Technology, Faculty of Engineering, State University of Jakarta
 
 
 ## Overview
