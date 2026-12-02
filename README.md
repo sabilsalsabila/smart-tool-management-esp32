@@ -4,7 +4,6 @@ An RFID-based electronic lock for a tool drawer in a laboratory or workshop. A r
 
 Group coursework project (5 members) for RFID Technology, Automation Engineering Technology, Faculty of Engineering, Universitas Negeri Jakarta, 2026.
 
-> The code in this repository was rebuilt from the project report.
 
 ## Overview
 
